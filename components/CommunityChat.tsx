@@ -5,7 +5,7 @@ import { Card } from './ui/card';
 import { Avatar, AvatarFallback } from './ui/avatar';
 import { Badge } from './ui/badge';
 import { 
-  ArrowLeft, 
+  ArrowLeft,
   Send, 
   MoreVertical, 
   Shield,
